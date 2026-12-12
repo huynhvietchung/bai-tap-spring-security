@@ -1,0 +1,15 @@
+﻿target/
+**/target/
+.env
+.env.*
+!.env.example
+.idea/
+*.iml
+.vscode/
+.settings/
+.classpath
+.project
+.factorypath
+*.log
+.DS_Store
+Thumbs.db
